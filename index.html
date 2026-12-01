@@ -58,7 +58,7 @@ h1, h2, h3 { font-family: var(--display); font-weight: 400; margin: 0; text-wrap
 /* phone + notification */
 .show { display: grid; grid-template-columns: minmax(0, 300px) minmax(0, 1fr); gap: var(--space-5); align-items: center; }
 .phone { width: 100%; max-width: 300px; aspect-ratio: 1290 / 2796; margin: 0 auto; border-radius: 40px; padding: 8px; background: #08040e; box-shadow: var(--shadow-soft); }
-.screen { position: relative; height: 100%; border-radius: 32px; overflow: hidden; background: #140812 url(wallpapers/dec-1212.png) center / cover; color: #faf0e6; }
+.screen { position: relative; height: 100%; border-radius: 32px; overflow: hidden; background: #140812 url(wallpapers/preview_december_2026.jpg) center / cover; color: #faf0e6; }
 .lock-date { position: absolute; top: 9%; left: 0; right: 0; text-align: center; font: 600 13px/18px var(--body); opacity: .9; }
 .lock-time { position: absolute; top: 12%; left: 0; right: 0; text-align: center; font: 400 62px/1 var(--display); font-variant-numeric: lining-nums tabular-nums; }
 .note { position: absolute; left: 10px; right: 10px; bottom: 9%; padding: 10px 12px; border-radius: 12px; background: rgba(42, 28, 48, .82); backdrop-filter: blur(10px); font: 400 12px/17px var(--body); }
@@ -104,6 +104,7 @@ footer img { width: 56px; height: 56px; border-radius: 9999px; }
   .wrap { gap: var(--space-5); }
   .sec h2 { font-size: 32px; line-height: 38px; }
 }
+#wp-note a { color: inherit; text-underline-offset: 3px; }
 </style>
 </head>
 <body>
@@ -116,8 +117,9 @@ footer img { width: 56px; height: 56px; border-radius: 9999px; }
   <p class="lede"><span>new moon</span><i>·</i><span>12/12</span><i>·</i><span>solstice</span><i>·</i><span>cold moon</span></p>
   <div class="actions">
     <a class="btn" href="rose_december_2026.ics" download>Add December to my calendar</a>
-    <a class="btn quiet" href="#december">See what arrives</a>
+    <a class="btn quiet" id="wp-dl" href="wallpapers/rose_december_2026_americas.zip" download>Get the December wallpapers</a>
   </div>
+  <p class="fine" id="wp-note">Three lock screens. Moon dates set for <b id="wp-ed">the Americas &amp; Europe</b>. <a href="#" id="wp-swap">Use <span id="wp-other">Asia &amp; Australia</span> dates instead</a>.</p>
   <p class="fine">Nine reminders, each with a short note for that night. Tap the file on your phone and choose Add All. Nothing is billed, nothing renews.</p>
 </header>
 
@@ -214,6 +216,17 @@ function render() {
   });
 }
 render();
+
+// December wallpapers: two editions, picked from the phone's clock. UTC+5 or more = Asia & Australia.
+(() => {
+  const ED = { americas: 'the Americas &amp; Europe', asia: 'Asia &amp; Australia' };
+  let ed = 'americas';
+  try { if (-new Date().getTimezoneOffset() >= 300) ed = 'asia'; } catch (e) {}
+  const a = document.getElementById('wp-dl'), b = document.getElementById('wp-ed'), o = document.getElementById('wp-other');
+  const set = e => { ed = e; a.href = 'wallpapers/rose_december_2026_' + e + '.zip'; b.innerHTML = ED[e]; o.innerHTML = ED[e === 'asia' ? 'americas' : 'asia']; };
+  document.getElementById('wp-swap').onclick = ev => { ev.preventDefault(); set(ed === 'asia' ? 'americas' : 'asia'); };
+  set(ed);
+})();
 </script>
 </body>
 </html>
