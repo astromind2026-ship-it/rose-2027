@@ -4,6 +4,12 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Manifest with Rose · December 2026</title>
+<meta name="description" content="Moon and portal-date reminders on your phone, each with a one-minute ritual and a short audio from Rose. December is free.">
+<meta property="og:title" content="Manifest on the nights that count · December is free">
+<meta property="og:description" content="Moon and portal-date reminders on your phone, each with a one-minute ritual and a short audio from Rose.">
+<meta property="og:image" content="https://astromind2026-ship-it.github.io/rose-2027/wallpapers/preview_december_2026.jpg">
+<meta property="og:url" content="https://astromind2026-ship-it.github.io/rose-2027/">
+<meta name="twitter:card" content="summary_large_image">
 <meta name="description" content="A free December for your calendar: new moon, 12/12, solstice, Cold Moon. Reminders that arrive with the date.">
 <link rel="icon" href="assets/rose-monogram.png">
 <style>
@@ -105,6 +111,18 @@ footer img { width: 56px; height: 56px; border-radius: 9999px; }
   .sec h2 { font-size: 32px; line-height: 38px; }
 }
 #wp-note a { color: inherit; text-underline-offset: 3px; }
+.hero h1 { max-width: 20ch; }
+.lede { max-width: 38ch; }
+.wins { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--space-3); max-width: 760px; text-align: left; }
+.wins li { background: var(--surface-200); border-radius: 12px; padding: var(--space-3); box-shadow: var(--shadow-soft); display: flex; flex-direction: column; gap: var(--space-1); }
+.wins b { font: 400 20px/24px var(--label); letter-spacing: .12em; text-transform: uppercase; color: var(--accent); }
+.wins span { font-size: 15px; line-height: 22px; color: var(--ink-muted); }
+.wp { align-items: center; text-align: center; }
+.wp-row { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--space-3); width: 100%; max-width: 560px; }
+.wp-tile { display: flex; flex-direction: column; gap: var(--space-2); align-items: center; border: 0; background: none; padding: 0; color: var(--ink); font: 600 14px/18px var(--body); cursor: pointer; text-decoration: none; }
+.wp-tile img { width: 100%; aspect-ratio: 360 / 780; object-fit: cover; border-radius: 14px; box-shadow: var(--shadow-soft); display: block; }
+.wp-tile small { font: 400 13px/18px var(--body); color: var(--ink-muted); }
+@media (max-width: 720px) { .wins { grid-template-columns: minmax(0, 1fr); } .wp-row { gap: var(--space-2); } }
 </style>
 </head>
 <body>
@@ -113,15 +131,26 @@ footer img { width: 56px; height: 56px; border-radius: 9999px; }
 <header class="hero">
   <p class="mark">Manifest with Rose</p>
   <p class="kicker">December 2026 · Free</p>
-  <h1>The right night, already in your calendar.</h1>
-  <p class="lede"><span>new moon</span><i>·</i><span>12/12</span><i>·</i><span>solstice</span><i>·</i><span>cold moon</span></p>
+  <h1>Manifest more money and more calm, on the nights that count.</h1>
+  <p class="lede">A wish said on a random Tuesday swims against the current. Said on the new moon, on 12/12, on the solstice, it moves with the energy the universe is already handing you. Your phone tells you when those nights arrive, with a one-minute ritual and a short audio from Rose for each one.</p>
+  <ul class="wins">
+    <li><b>Abundance</b><span>Set one money wish on the new moon and carry it all the way to 12/12.</span></li>
+    <li><b>Calm</b><span>A two-minute audio to fall asleep on, instead of scrolling.</span></li>
+    <li><b>Follow-through</b><span>No dates to remember. The right night finds you.</span></li>
+  </ul>
   <div class="actions">
-    <a class="btn" href="rose_december_2026.ics" download>Add December to my calendar</a>
-    <a class="btn quiet" id="wp-dl" href="wallpapers/rose_december_2026_americas.zip" download>Get the December wallpapers</a>
+    <a class="btn" href="rose_december_2026.ics">Add December to my calendar</a>
+    <a class="btn quiet" href="#wallpapers">Get the lock screens</a>
   </div>
-  <p class="fine" id="wp-note">Three lock screens. Moon dates set for <b id="wp-ed">the Americas &amp; Europe</b>. <a href="#" id="wp-swap">Use <span id="wp-other">Asia &amp; Australia</span> dates instead</a>.</p>
-  <p class="fine">Nine reminders, each with a short note for that night. Tap the file on your phone and choose Add All. Nothing is billed, nothing renews.</p>
+  <p class="fine">Free, nine reminders. On iPhone, tap the button and choose Add All. On Android, download the file and open it with Google Calendar. Nothing is billed, nothing renews.</p>
 </header>
+
+<section class="sec wp" id="wallpapers" aria-label="December lock screens">
+  <p class="kicker">Lock screens</p>
+  <h2>Tap one to save it to your photos.</h2>
+  <div class="wp-row" id="wp-row"></div>
+  <p class="fine" id="wp-note">Moon dates set for <b id="wp-ed">the Americas &amp; Europe</b>. <a href="#" id="wp-swap">Use <span id="wp-other">Asia &amp; Australia</span> dates instead</a>. Then in Photos: Share, Use as Wallpaper.</p>
+</section>
 
 <section class="show" aria-label="What it looks like on your phone">
   <div class="phone" role="img" aria-label="A lock screen showing a reminder: 12:12 in 2 minutes">
@@ -140,7 +169,7 @@ footer img { width: 56px; height: 56px; border-radius: 9999px; }
 
 <section class="sec" id="december">
   <p class="kicker">Your December</p>
-  <h2>Nine dates, in your time.</h2>
+  <h2>Nine reminders, in your time.</h2>
   <div class="zones" id="zones" role="group" aria-label="Time zone"></div>
   <div class="cal">
     <div class="grid" id="grid"></div>
@@ -154,7 +183,7 @@ footer img { width: 56px; height: 56px; border-radius: 9999px; }
   <h2>The whole year, from January 1.</h2>
   <p class="aff">I am already on the right night.</p>
   <p class="fine">Every full moon, new moon, portal date, eclipse and retrograde of 2027, plus 21 Nights to begin the year. December stays yours either way.</p>
-  <a class="btn" href="#">See the 2027 calendar</a>
+  <a class="btn" href="https://manifestwithrose.gumroad.com/l/2027-calendar">See the 2027 calendar</a>
 </section>
 
 <footer>
@@ -165,9 +194,9 @@ footer img { width: 56px; height: 56px; border-radius: 9999px; }
 </main>
 
 <script>
-const EVENTS = [{"id": "new-moon", "kind": "New Moon", "utc": "2026-12-09T00:52:00Z", "alarm": 120, "title": "New moon in 2 hours. Choose your 12/12 wish.", "notes": "New moons are for planting. Full moons are for letting go.\n\n1. One wish only. Write it in the present tense: \"I have\", not \"I want\".\n2. Put the note where you will see it on the 12th.\n3. Don't tell anyone yet."}, {"id": "eve-1212", "kind": "12/12 Portal", "local": "2026-12-11T21:00", "alarm": 0, "title": "Tomorrow, 12:12 happens twice.", "notes": "Most people only catch one.\n\nTonight:\n1. Read your new-moon wish once before bed.\n2. You don't need to set alarms. Both 12:12s are already in this calendar.\n3. Sleep. The first one comes while you rest."}, {"id": "first-1212", "kind": "12/12 Portal", "local": "2026-12-12T00:12", "alarm": null, "title": "12:12. The first one.", "notes": "If you're awake: one slow breath in, say the wish once, go back to sleep.\n\nIf you slept through this, you are not late. The second one is at noon."}, {"id": "second-1212", "kind": "12/12 Portal", "local": "2026-12-12T12:12", "alarm": 2, "title": "12:12 in 2 minutes. Have your wish ready.", "notes": "At 12:12 exactly:\n1. Read the wish out loud, once.\n2. Say \"thank you\" as if it is already done.\n\nThat's all. No ritual needed."}, {"id": "night-1212", "kind": "12/12 Portal", "local": "2026-12-12T21:00", "alarm": 0, "title": "The last hours of 12/12. Don't spend them on a new wish.", "notes": "Tonight is for the same wish, not a longer list.\n\nFall asleep to the 12/12 Portal sleep track."}, {"id": "solstice", "kind": "Winter Solstice", "utc": "2026-12-21T20:50:00Z", "alarm": 120, "title": "Solstice in 2 hours. The year turns here.", "notes": "North of the equator this is the longest night. From here the light comes back.\n\n1. Name one thing you are done carrying.\n2. Write it down, fold it once, throw it away.\n3. Light a candle or a lamp and leave it on for ten minutes."}, {"id": "cold-moon", "kind": "Cold Moon", "utc": "2026-12-24T01:28:00Z", "alarm": 120, "title": "Cold Moon peaks in 2 hours. Let one thing go before Christmas.", "notes": "The last full moon of 2026, and a supermoon. Full moons are for releasing, not asking.\n\n1. Finish this sentence: \"I am not taking ___ into 2027.\"\n2. Say it once, out loud.\n3. If the sky is clear, look at the moon. Thirty seconds counts."}, {"id": "last-night", "kind": "Year End", "local": "2026-12-31T21:00", "alarm": 0, "title": "Three hours left in 2026. Don't make resolutions yet.", "notes": "Tonight, look back, not forward.\n\n1. Write three things that worked out this year, even small ones.\n2. Read them out loud.\n3. Tomorrow is Night 1 of 21 Nights. It is already in this calendar."}, {"id": "night-1", "kind": "21 Nights", "local": "2027-01-01T21:00", "alarm": 0, "title": "Night 1 of 21.", "notes": "Ten minutes before sleep, at the same time, for 21 nights.\n\nTonight's track:"}];
+const EVENTS = [{"id": "new-moon", "kind": "New Moon", "utc": "2026-12-09T00:52:00Z", "alarm": 120, "title": "New moon in 2 hours. Choose your 12/12 wish.", "notes": "New moons are for planting, and this one is the seed for 12/12.\n\n1. One wish only. Write it in the present tense: \"I have\", not \"I want\".\n2. Put the note where you will see it on the 12th.\n3. Don't tell anyone yet.", "audio": "new-moon.mp3", "duration": "1:38"}, {"id": "eve-1212", "kind": "12/12 Portal", "local": "2026-12-11T21:00", "alarm": 0, "title": "Tomorrow, 12:12 happens twice.", "notes": "Most people only catch one.\n\nTonight:\n1. Read your new-moon wish once before bed.\n2. You don't need to set alarms. Both 12:12s are already in this calendar.\n3. Sleep. The first one comes while you rest.", "audio": "eve-1212.mp3", "duration": "1:37"}, {"id": "first-1212", "kind": "12/12 Portal", "local": "2026-12-12T00:12", "alarm": null, "title": "12:12. The first one.", "notes": "If you're awake: one slow breath in, say the wish once, go back to sleep.\n\nIf you slept through this, you are not late. The second one is at noon.", "audio": "first-1212.mp3", "duration": "0:33"}, {"id": "second-1212", "kind": "12/12 Portal", "local": "2026-12-12T12:12", "alarm": 2, "title": "12:12 in 2 minutes. Have your wish ready.", "notes": "At 12:12 exactly:\n1. Read the wish out loud, once.\n2. Say \"thank you\" as if it is already done.\n\nThat's all. No ritual needed.", "audio": "second-1212.mp3", "duration": "1:32"}, {"id": "night-1212", "kind": "12/12 Portal", "local": "2026-12-12T21:00", "alarm": 0, "title": "Last hours of 12/12. Keep the same wish.", "notes": "Tonight is for the same wish, not a longer list.\n\n1. Read it one last time, slowly.\n2. Put the note somewhere safe. The Cold Moon comes in a few days, and that one is for letting go.\n3. Fall asleep to tonight's 12/12 track.", "audio": "night-1212.mp3", "duration": "1:40"}, {"id": "solstice", "kind": "Winter Solstice", "utc": "2026-12-21T20:50:00Z", "alarm": 120, "title": "Solstice in 2 hours. The year turns here.", "notes": "North of the equator this is the longest night. From here the light comes back.\n\n1. Name one thing you are done carrying.\n2. Write it down, fold it once, throw it away.\n3. Light a candle or a lamp and leave it on for ten minutes.", "audio": "solstice.mp3", "duration": "1:54"}, {"id": "cold-moon", "kind": "Cold Moon", "utc": "2026-12-24T01:28:00Z", "alarm": 120, "title": "Cold Moon in 2 hours. Let one thing go.", "notes": "The last full moon of 2026, and a supermoon. Full moons are for releasing, not asking.\n\n1. Finish this sentence: \"I am not taking ___ into 2027.\"\n2. Say it once, out loud.\n3. If the sky is clear, look at the moon. Thirty seconds counts.", "audio": "cold-moon.mp3", "duration": "1:48"}, {"id": "last-night", "kind": "Year End", "local": "2026-12-31T21:00", "alarm": 0, "title": "Three hours left in 2026. Look back first.", "notes": "Tonight, look back, not forward.\n\n1. Write three things that worked out this year, even small ones.\n2. Read them out loud.\n3. Tomorrow is Night 1 of 21 Nights. It is already in this calendar.", "audio": "last-night.mp3", "duration": "1:50", "upsell": "Get Nights 2 to 21 and all of 2027"}, {"id": "night-1", "kind": "21 Nights", "local": "2027-01-01T21:00", "alarm": 0, "title": "Night 1 of 21. Nothing to fix tonight.", "notes": "Twenty-one short nights about money and rest begin tonight. If you have the 2027 calendar, Nights 2 to 21 are already in it.\n\n1. Get into bed ten minutes earlier than usual.\n2. Say: \"I don't have to fix anything tonight. I only have to show up.\"\n3. Put the phone face down and let tonight's track play.", "audio": "night-1.mp3", "duration": "3:14", "upsell": "Get Nights 2 to 21 and all of 2027"}];
 const ZONES = [['America/New_York', 'New York'], ['America/Los_Angeles', 'Los Angeles'], ['Europe/London', 'London'], ['Asia/Tokyo', 'Tokyo']];
-let zone = (() => { try { const z = Intl.DateTimeFormat().resolvedOptions().timeZone; return ZONES.some(a => a[0] === z) ? z : ZONES[0][0]; } catch (e) { return ZONES[0][0]; } })();
+let zone = (() => { try { const z = Intl.DateTimeFormat().resolvedOptions().timeZone; if (z && !ZONES.some(a => a[0] === z)) ZONES.unshift([z, 'Your time']); return z || ZONES[0][0]; } catch (e) { return ZONES[0][0]; } })();
 let picked = 12;
 
 function fmt(date, tz) {
@@ -222,8 +251,27 @@ render();
   const ED = { americas: 'the Americas &amp; Europe', asia: 'Asia &amp; Australia' };
   let ed = 'americas';
   try { if (-new Date().getTimezoneOffset() >= 300) ed = 'asia'; } catch (e) {}
-  const a = document.getElementById('wp-dl'), b = document.getElementById('wp-ed'), o = document.getElementById('wp-other');
-  const set = e => { ed = e; a.href = 'wallpapers/rose_december_2026_' + e + '.zip'; b.innerHTML = ED[e]; o.innerHTML = ED[e === 'asia' ? 'americas' : 'asia']; };
+  const STYLES = [['dream', 'Dream'], ['phases', 'Moon phases'], ['glass', 'Month']];
+  const row = document.getElementById('wp-row'), b = document.getElementById('wp-ed'), o = document.getElementById('wp-other');
+  const files = {};   // fetched ahead, so the share sheet opens inside the tap (iOS needs that)
+  const url = (e, s) => 'wallpapers/december_2026_' + e + '_' + s + '.jpg';
+  const canShareFiles = (() => { try { return !!(navigator.canShare && navigator.canShare({ files: [new File([''], 'x.jpg', { type: 'image/jpeg' })] })); } catch (e) { return false; } })();
+  function prefetch(e) {
+    if (!canShareFiles) return;
+    STYLES.forEach(([s]) => { const u = url(e, s); if (files[u]) return;
+      files[u] = fetch(u).then(r => r.blob()).then(bl => (files[u] = new File([bl], 'rose_december_2026_' + s + '.jpg', { type: 'image/jpeg' }))).catch(() => { delete files[u]; }); });
+  }
+  function set(e) {
+    ed = e; b.innerHTML = ED[e]; o.innerHTML = ED[e === 'asia' ? 'americas' : 'asia']; row.textContent = '';
+    STYLES.forEach(([s, label]) => {
+      const u = url(e, s), t = document.createElement('a');
+      t.className = 'wp-tile'; t.href = u; t.download = 'rose_december_2026_' + s + '.jpg';
+      t.innerHTML = '<img loading="lazy" alt="December lock screen, ' + label + ' style" src="' + u.replace('.jpg', '_thumb.jpg') + '"><span>' + label + '</span><small>' + (canShareFiles ? 'Tap, then Save Image' : 'Download') + '</small>';
+      t.onclick = ev => { const f = files[u]; if (f instanceof File) { ev.preventDefault(); navigator.share({ files: [f] }).catch(() => {}); } };
+      row.appendChild(t);
+    });
+    prefetch(e);
+  }
   document.getElementById('wp-swap').onclick = ev => { ev.preventDefault(); set(ed === 'asia' ? 'americas' : 'asia'); };
   set(ed);
 })();

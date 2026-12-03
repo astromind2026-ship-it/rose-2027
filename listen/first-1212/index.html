@@ -43,6 +43,7 @@ h1 { margin: 0; font: italic 400 32px/44px var(--display); text-wrap: balance; }
 .time { font: 400 28px/28px var(--label); letter-spacing: .08em; color: var(--ink-muted); min-height: 28px; }
 .notes { text-align: left; background: var(--surface-200); border-radius: 12px; padding: 24px; box-shadow: 0 8px 32px rgba(0, 0, 0, .45); width: 100%; }
 .notes pre { margin: 0; white-space: pre-wrap; font: inherit; }
+.upsell { display: inline-block; padding: 14px 28px; border-radius: 9999px; background: var(--action); color: var(--on-action); text-decoration: none; font-weight: 600; }
 .pending { font-style: italic; color: var(--ink-muted); }
 a { color: var(--accent); }
 .fine { font-size: 13px; line-height: 20px; color: var(--ink-muted); }
@@ -57,17 +58,18 @@ a { color: var(--accent); }
 
   <div class="ring">
     <svg viewBox="0 0 224 224" aria-hidden="true"><circle class="track" cx="112" cy="112" r="100"/><circle class="prog" id="prog" cx="112" cy="112" r="100"/></svg>
-    <button class="play" id="play" type="button" disabled aria-label="Play">
+    <button class="play" id="play" type="button"  aria-label="Play">
       <svg viewBox="0 0 24 24" id="icon" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>
     </button>
   </div>
-  <p class="time" id="time" aria-live="off">Rose is still recording this one.</p>
-  
+  <p class="time" id="time" aria-live="off">0:33</p>
+  <audio id="audio" preload="metadata" src="../../audio/first-1212.mp3"></audio>
 
   <section class="notes" aria-label="Tonight's note"><pre>If you&#x27;re awake: one slow breath in, say the wish once, go back to sleep.
 
 If you slept through this, you are not late. The second one is at noon.</pre></section>
-  <p class="fine"><a href="../../">All of December</a> · manifest.with.rose</p>
+  
+  <p class="fine"><a href="../../">About the calendar</a> · manifest.with.rose</p>
 </main>
 <script>
 (function () {

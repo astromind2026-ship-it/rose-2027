@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="robots" content="noindex">
-<title>Cold Moon peaks in 2 hours. Let one thing go before Christmas. · Manifest with Rose</title>
+<title>Cold Moon in 2 hours. Let one thing go. · Manifest with Rose</title>
 <link rel="icon" href="../../assets/rose-monogram.png">
 <style>
 @font-face { font-family: "Playfair Display"; src: url(../../fonts/Playfair.ttf); font-weight: 400 900; font-style: normal; font-display: swap; }
@@ -43,6 +43,7 @@ h1 { margin: 0; font: italic 400 32px/44px var(--display); text-wrap: balance; }
 .time { font: 400 28px/28px var(--label); letter-spacing: .08em; color: var(--ink-muted); min-height: 28px; }
 .notes { text-align: left; background: var(--surface-200); border-radius: 12px; padding: 24px; box-shadow: 0 8px 32px rgba(0, 0, 0, .45); width: 100%; }
 .notes pre { margin: 0; white-space: pre-wrap; font: inherit; }
+.upsell { display: inline-block; padding: 14px 28px; border-radius: 9999px; background: var(--action); color: var(--on-action); text-decoration: none; font-weight: 600; }
 .pending { font-style: italic; color: var(--ink-muted); }
 a { color: var(--accent); }
 .fine { font-size: 13px; line-height: 20px; color: var(--ink-muted); }
@@ -53,23 +54,24 @@ a { color: var(--accent); }
 <main>
   <p class="mark">Manifest with Rose</p>
   <p class="kicker">Cold Moon</p>
-  <h1>Cold Moon peaks in 2 hours. Let one thing go before Christmas.</h1>
+  <h1>Cold Moon in 2 hours. Let one thing go.</h1>
 
   <div class="ring">
     <svg viewBox="0 0 224 224" aria-hidden="true"><circle class="track" cx="112" cy="112" r="100"/><circle class="prog" id="prog" cx="112" cy="112" r="100"/></svg>
-    <button class="play" id="play" type="button" disabled aria-label="Play">
+    <button class="play" id="play" type="button"  aria-label="Play">
       <svg viewBox="0 0 24 24" id="icon" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>
     </button>
   </div>
-  <p class="time" id="time" aria-live="off">Rose is still recording this one.</p>
-  
+  <p class="time" id="time" aria-live="off">1:48</p>
+  <audio id="audio" preload="metadata" src="../../audio/cold-moon.mp3"></audio>
 
   <section class="notes" aria-label="Tonight's note"><pre>The last full moon of 2026, and a supermoon. Full moons are for releasing, not asking.
 
 1. Finish this sentence: &quot;I am not taking ___ into 2027.&quot;
 2. Say it once, out loud.
 3. If the sky is clear, look at the moon. Thirty seconds counts.</pre></section>
-  <p class="fine"><a href="../../">All of December</a> · manifest.with.rose</p>
+  
+  <p class="fine"><a href="../../">About the calendar</a> · manifest.with.rose</p>
 </main>
 <script>
 (function () {
